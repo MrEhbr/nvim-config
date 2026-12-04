@@ -12,6 +12,10 @@ require("lazy").setup({ import = "plugins" }, {
 	install = {
 		missing = true,
 	},
+	dev = {
+		path = "~/Projects/Forks",
+		fallback = true,
+	},
 	checker = {
 		enabled = true,
 		notify = false,

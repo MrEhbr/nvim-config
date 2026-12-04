@@ -1,10 +1,11 @@
 return {
-	"folke/sidekick.nvim",
+	"MrEhbr/sidekick.nvim",
+	dev = true,
 	opts = {
 		cli = {
 			mux = {
-				backend = "tmux",
-				enabled = false,
+				enabled = true,
+				create = "split",
 			},
 			nes = {
 				enabled = false,
