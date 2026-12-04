@@ -2,13 +2,13 @@ return {
 	"MrEhbr/sidekick.nvim",
 	dev = true,
 	opts = {
+		nes = {
+			enabled = false,
+		},
 		cli = {
 			mux = {
 				enabled = true,
 				create = "split",
-			},
-			nes = {
-				enabled = false,
 			},
 			tools = {
 				claude = { cmd = { "claude", "--mcp-config", vim.fn.expand("$HOME/.claude/.mcp.json") } },
@@ -43,7 +43,6 @@ return {
 		},
 	},
 	config = function(_, opts)
-		vim.g.sidekick_nes = false
 		require("sidekick").setup(opts)
 	end,
 	keys = {
