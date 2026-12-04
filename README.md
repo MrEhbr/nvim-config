@@ -22,7 +22,7 @@ Optional, per feature:
 
 - `gh` — GitHub integration (octo.nvim)
 - `direnv` — per-project environments (direnv.nvim)
-- `tmux` — seamless split navigation (vim-tmux-navigator)
+- `rex` — split navigation across Rex panes and sidekick agent splits
 - `cargo` — `:LspCargoFeatures` completion reads `cargo metadata`
 
 ## Structure

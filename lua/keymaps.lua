@@ -27,10 +27,22 @@ vim.keymap.set("n", "<C-u>", "<C-u>zz", { nowait = true, desc = "Page Up and Cen
 vim.keymap.set("i", "<C-b>", "<ESC>^i", { desc = "Beginning of line" })
 vim.keymap.set("i", "<C-e>", "<End>", { desc = "End of line" })
 
-vim.keymap.set("n", "<C-h>", "<cmd>TmuxNavigateLeft<CR>", { desc = "Window left" })
-vim.keymap.set("n", "<C-l>", "<cmd>TmuxNavigateRight<CR>", { desc = "Window right" })
-vim.keymap.set("n", "<C-j>", "<cmd>TmuxNavigateDown<CR>", { desc = "Window down" })
-vim.keymap.set("n", "<C-k>", "<cmd>TmuxNavigateUp<CR>", { desc = "Window Up" })
+local rex = vim.env.REX_BIN_DIR and vim.fs.joinpath(vim.env.REX_BIN_DIR, "rex") or "rex"
+
+local function navigate(wincmd, direction)
+	return function()
+		local win = vim.api.nvim_get_current_win()
+		vim.cmd.wincmd(wincmd)
+		if vim.api.nvim_get_current_win() == win then
+			vim.system({ rex, "focus", direction, "--wrap" })
+		end
+	end
+end
+
+vim.keymap.set("n", "<C-h>", navigate("h", "left"), { desc = "Window left" })
+vim.keymap.set("n", "<C-l>", navigate("l", "right"), { desc = "Window right" })
+vim.keymap.set("n", "<C-j>", navigate("j", "down"), { desc = "Window down" })
+vim.keymap.set("n", "<C-k>", navigate("k", "up"), { desc = "Window Up" })
 vim.keymap.set("n", "<M-S-Up>", "<cmd>resize +2<cr>", { desc = "Increase window height" })
 vim.keymap.set("n", "<M-S-Down>", "<cmd>resize -2<cr>", { desc = "Decrease window height" })
 vim.keymap.set("n", "<M-S-Left>", "<cmd>vertical resize -2<cr>", { desc = "Decrease window width" })

@@ -1,5 +1,4 @@
 return {
-	{ "christoomey/vim-tmux-navigator", lazy = false },
 	{ "tpope/vim-sleuth", lazy = false },
 	{
 		"NotAShelf/direnv.nvim",

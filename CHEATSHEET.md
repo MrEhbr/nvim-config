@@ -411,7 +411,7 @@ Enhanced `a` (around) and `i` (inside) textobjects with extra targets.
 
 ---
 
-## Window Navigation (tmux-aware)
+## Window Navigation (Rex-aware)
 
 | Key | Action |
 |-----|--------|
@@ -613,7 +613,7 @@ Toggle with `<leader>uf`, or format on demand with `<leader>fm`. PHP formats
 | **Git** | gitsigns, diffview, octo.nvim |
 | **Testing** | neotest (golang, rust, plenary, vim-test), nvim-coverage |
 | **Debugging** | nvim-dap, nvim-dap-view, dap-virtual-text, dap-disasm |
-| **Navigation** | harpoon, flash.nvim, oil.nvim, fff.nvim, vim-tmux-navigator |
+| **Navigation** | harpoon, flash.nvim, oil.nvim, fff.nvim |
 | **Text** | mini.nvim (basics, ai, surround, comment, pairs), cutlass |
 | **AI** | sidekick.nvim |
 | **Folding** | nvim-ufo |
