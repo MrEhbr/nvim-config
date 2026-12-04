@@ -404,7 +404,6 @@ Enhanced `a` (around) and `i` (inside) textobjects with extra targets.
 | `<leader>sq` | Quickfix picker |
 | `<leader>uh` | Undo history |
 | `<leader>qq` | Quit all |
-| `<M-p>` | Toggle nvim-dbee (database UI) |
 | `gx` | Open file path or URI under cursor |
 | `g/` | Search inside visual selection |
 | `:ShowkeysToggle` | Toggle on-screen keypress display |
@@ -593,10 +592,9 @@ Toggle with `<leader>uf`, or format on demand with `<leader>fm`. PHP formats
 4. **Folding peek** (`zK`) - Preview fold contents without opening
 5. **Quickfix workflow** - `<leader>ql` to toggle, `<M-j/k>` to navigate results
 6. **Code coverage** - Available for Go via nvim-coverage plugin
-7. **Database queries** - Use nvim-dbee with SQL completion
-8. **Scratch buffers** (`<leader>.`) - Quick temporary editing space
-9. **Which-key** - Press leader and wait to see available keymaps
-10. **Format toggle** (`<leader>uf`) - Disable auto-format when needed
+7. **Scratch buffers** (`<leader>.`) - Quick temporary editing space
+8. **Which-key** - Press leader and wait to see available keymaps
+9. **Format toggle** (`<leader>uf`) - Disable auto-format when needed
 
 ---
 
@@ -617,7 +615,6 @@ Toggle with `<leader>uf`, or format on demand with `<leader>fm`. PHP formats
 | **Text** | mini.nvim (basics, ai, surround, comment, pairs), cutlass |
 | **AI** | sidekick.nvim |
 | **Folding** | nvim-ufo |
-| **Database** | nvim-dbee |
 | **Markdown** | render-markdown.nvim |
 
 Indent guides come from `snacks.indent` (toggle with `<leader>ug`).

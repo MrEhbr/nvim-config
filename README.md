@@ -44,7 +44,6 @@ lua/
     lsp.lua           capabilities
     snacks.lua        custom picker actions
     utils.lua         file path and git URL helpers
-    dbee.lua          nvim-dbee tab layout
   plugins/            one file per plugin or related group (27 files)
 after/queries/        Tree-sitter query overrides (go, rust, php, bruno)
 flake.nix             Nix devshell for working on this config (stylua, lua_ls)
