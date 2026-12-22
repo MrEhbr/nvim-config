@@ -18,6 +18,7 @@ return {
 	},
 	{
 		"MrEhbr/review.nvim",
+		dir = "~/Projects/review.nvim",
 		dependencies = { "esmuellert/codediff.nvim" },
 		cmd = "Review",
 		opts = {},

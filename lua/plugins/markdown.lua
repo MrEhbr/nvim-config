@@ -4,6 +4,8 @@ return {
 		ft = { "markdown", "quarto", "rmd" },
 		dependencies = { "nvim-treesitter/nvim-treesitter" },
 		opts = {
+			render_modes = true,
+			anti_conceal = { enabled = false },
 			heading = {
 				enabled = true,
 				sign = false,
